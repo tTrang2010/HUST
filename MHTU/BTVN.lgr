@@ -1,0 +1,44 @@
+  LINGO/WIN64 21.0.38 (22 Apr 2025), LINDO API 15.0.6099.233
+
+  Licensee info: Eval Use Only
+  License expires: 29 MAR 2026
+
+  Global optimal solution found.
+  Objective value:                              19750.00
+  Infeasibilities:                              0.000000
+  Total solver iterations:                             3
+  Elapsed runtime seconds:                          0.03
+
+  Model Class:                                        LP
+
+  Total variables:                      5
+  Nonlinear variables:                  0
+  Integer variables:                    0
+
+  Total constraints:                   10
+  Nonlinear constraints:                0
+
+  Total nonzeros:                      20
+  Nonlinear nonzeros:                   0
+
+
+
+                                Variable           Value        Reduced Cost
+                                      X0        625.0000            0.000000
+                                      X1        1300.000            0.000000
+                                      X2        1250.000            0.000000
+                                      X3        1000.000            0.000000
+                                      X4        375.0000            0.000000
+
+                                     Row    Slack or Surplus      Dual Price
+                                       1        19750.00            1.000000
+                                       2        2375.000            0.000000
+                                       3        0.000000            5.000000
+                                       4        300.0000            0.000000
+                                       5        0.000000            13.75000
+                                       6        425.0000            0.000000
+                                       7        1200.000            0.000000
+                                       8        0.000000            4.000000
+                                       9        0.000000            5.250000
+                                      10        0.000000            33.00000
+
